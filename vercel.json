@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "pages/api/chat.js": { "maxDuration": 60 },
+    "pages/api/process.js": { "maxDuration": 60 }
+  }
+}
